@@ -1,0 +1,7 @@
+{
+  "name": "DuckDuckGo",
+  "search_url": "https://duckduckgo.com/?q={searchTerms}",
+  "suggestion_url": "https://duckduckgo.com/ac/?q={searchTerms}&type=list",
+  "startup": "restore",
+  "new_tab_url": "browser://newtab/"
+}

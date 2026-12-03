@@ -1,0 +1,11 @@
+{
+  "version": "3.54.0",
+  "url": "https://www.sqlite.org/2026/sqlite-amalgamation-3540000.zip",
+  "sha3_256": "7b670a62fdfbd672b75fef004cb703c8a3e87d3a5cc7d675b4a08337004a2d93",
+  "sha256": "68e913b0fe8ec6b4e5f391c594a28872884e80d6cd042a1e50c957be46b5aa4d",
+  "extracted_path": ".deps/sqlite-amalgamation-3540000",
+  "files": {
+    "sqlite3.c": "2da161e310ef0aba3465f22a4d12b8a43723236f0942fa76e8aac523c3317243",
+    "sqlite3.h": "cd20a2877bc82b94e36c1093b727dd87cfa3c1d581aac6e240925535cbd90166"
+  }
+}

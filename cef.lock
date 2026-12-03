@@ -1,0 +1,21 @@
+{
+  "last_modified": "2026-10-05T05:04:27.617000Z",
+  "name": "cef_binary_154.0.34+g14c5a08+chromium-154.0.8037.98_windows64.tar.bz2",
+  "sha1": "8c705a2ef1ce5f7b9655729a2d3de5d033a24d8b",
+  "size": 365396143,
+  "type": "standard",
+  "cef_version": "154.0.34+g14c5a08+chromium-154.0.8037.98",
+  "chromium_version": "154.0.8037.98",
+  "cef_revision": "14c5a089e8452874cb1a556dc3fde26ed2d87723",
+  "cef_revision_date": "2026-10-04T02:26:17Z",
+  "platform": "windows64",
+  "channel": "stable",
+  "api_version": 15400,
+  "url": "https://cef-builds.spotifycdn.com/cef_binary_154.0.34%2Bg14c5a08%2Bchromium-154.0.8037.98_windows64.tar.bz2",
+  "index_source": "https://cef-builds.spotifycdn.com/index.json",
+  "observed_at": "2026-10-05T06:38:48.562900+00:00",
+  "sandbox_compat": "265fca9293e6b6ef",
+  "sha256": "51ebf99f026c5901bb1c647053a00dc4abebed70fe24f5d9bcfaa0016b3f774b",
+  "extracted_path": ".deps/cef_binary_154.0.34+g14c5a08+chromium-154.0.8037.98_windows64",
+  "payload_verified": true
+}

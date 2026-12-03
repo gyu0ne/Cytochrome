@@ -1,0 +1,34 @@
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Local agent/tool caches
+.cache/
+.codex/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+
+# User/browser profile data
+profile/
+profiles/
+user-data/
+User Data/
+
+# Add exact generated/dependency paths when validated project structure introduces them.
+.deps/
+.build/
+.local/
+.codebase-memory/
+__pycache__/
